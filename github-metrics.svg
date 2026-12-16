@@ -133,7 +133,7 @@ rect.ContributionCalendar-day { rx: 0 !important; ry: 0 !important; }</style>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            5207 Commits
+                            5210 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -283,12 +283,12 @@ rect.ContributionCalendar-day { rx: 0 !important; ry: 0 !important; }</style>
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="385.20633850937253" height="8" fill="#00ffb9"/>
-                    <rect mask="url(#languages-bar)" x="385.20633850937253" y="0" width="196.595250105601" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="581.8015886149735" y="0" width="116.22076604088403" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="698.0223546558576" y="0" width="113.61001886433996" height="8" fill="#00d49a"/>
-                    <rect mask="url(#languages-bar)" x="811.6323735201976" y="0" width="56.15694116849533" height="8" fill="#009e76"/>
-                    <rect mask="url(#languages-bar)" x="867.7893146886929" y="0" width="52.21068531130718" height="8" fill="#5ec4a8"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="386.42026596880373" height="8" fill="#00ffb9"/>
+                    <rect mask="url(#languages-bar)" x="386.42026596880373" y="0" width="197.3987376950194" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="583.8190036638232" y="0" width="116.57118268177626" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="700.3901863455994" y="0" width="110.83798624089428" height="8" fill="#00d49a"/>
+                    <rect mask="url(#languages-bar)" x="811.2281725864937" y="0" width="56.3359496763805" height="8" fill="#009e76"/>
+                    <rect mask="url(#languages-bar)" x="867.5641222628741" y="0" width="52.43587773712578" height="8" fill="#5ec4a8"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -2340,7 +2340,7 @@ rect.ContributionCalendar-day { rx: 0 !important; ry: 0 !important; }</style>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 16 Dec 2026, 04:51:10 (timezone Europe/Minsk) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 16 Dec 2026, 16:01:29 (timezone Europe/Minsk) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
